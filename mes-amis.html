@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Amis - Toutou Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                <span>Toutou Love</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="tarifs.html" class="nav-link">Tarifs</a></li>
+                <li><a href="mes-amis.html" class="nav-link active">Mes Amis</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-fade-up">Mes Amis</h1>
+            <p class="animate-fade-up delay-1">Tous les adorables compagnons que j'ai eu le plaisir de garder</p>
+        </div>
+        <div class="header-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="friends-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <i class="fas fa-dog"></i>
+                    </div>
+                    <div class="stat-number" data-count="47">0</div>
+                    <div class="stat-label">Chiens gardés</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <i class="fas fa-cat"></i>
+                    </div>
+                    <div class="stat-number" data-count="32">0</div>
+                    <div class="stat-label">Chats gardés</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <div class="stat-number" data-count="15">0</div>
+                    <div class="stat-label">NAC gardés</div>
+                </div>
+                <div class="stat-item animate-on-scroll">
+                    <div class="stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">Câlins donnés</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="friends-filter">
+        <div class="container">
+            <div class="filter-buttons animate-on-scroll">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i>
+                    Tous
+                </button>
+                <button class="filter-btn" data-filter="dog">
+                    <i class="fas fa-dog"></i>
+                    Chiens
+                </button>
+                <button class="filter-btn" data-filter="cat">
+                    <i class="fas fa-cat"></i>
+                    Chats
+                </button>
+                <button class="filter-btn" data-filter="other">
+                    <i class="fas fa-rabbit"></i>
+                    NAC
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Friends Gallery -->
+    <section class="friends-gallery">
+        <div class="container">
+            <div class="gallery-grid" id="gallery-grid">
+                <!-- Dog Cards -->
+                <div class="friend-card animate-on-scroll" data-category="dog">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400" alt="Max">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 12 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Max</h3>
+                        <span class="friend-breed">Golden Retriever</span>
+                        <p class="friend-description">Un amour de chien, toujours joyeux et prêt pour les câlins !</p>
+                        <div class="friend-tags">
+                            <span class="tag">Joueur</span>
+                            <span class="tag">Affectueux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="cat">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Luna">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardée 8 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Luna</h3>
+                        <span class="friend-breed">Chat Européen</span>
+                        <p class="friend-description">Princesse timide au début mais très câline une fois en confiance.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Calme</span>
+                            <span class="tag">Indépendante</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="dog">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=400" alt="Bella">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardée 15 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Bella</h3>
+                        <span class="friend-breed">Bouledogue Français</span>
+                        <p class="friend-description">Petite boule d'énergie qui adore jouer et faire des siestes.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Énergique</span>
+                            <span class="tag">Gourmande</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="other">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=400" alt="Caramel">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 6 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Caramel</h3>
+                        <span class="friend-breed">Lapin Nain</span>
+                        <p class="friend-description">Adorable petit lapin curieux qui aime explorer.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Curieux</span>
+                            <span class="tag">Doux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="dog">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=400" alt="Rocky">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 10 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Rocky</h3>
+                        <span class="friend-breed">Berger Allemand</span>
+                        <p class="friend-description">Grand protecteur au cœur tendre, parfait compagnon de randonnée.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Protecteur</span>
+                            <span class="tag">Loyal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="cat">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?w=400" alt="Moustache">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 5 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Moustache</h3>
+                        <span class="friend-breed">Maine Coon</span>
+                        <p class="friend-description">Majestueux géant doux, roi du ronronnement.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Majestueux</span>
+                            <span class="tag">Ronronneur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="dog">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=400" alt="Coco">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardée 7 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Coco</h3>
+                        <span class="friend-breed">Cocker Spaniel</span>
+                        <p class="friend-description">Douce et affectueuse, elle adore les longues promenades.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Douce</span>
+                            <span class="tag">Active</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="other">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1548767797-d8c844163c4c?w=400" alt="Noisette">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardée 4 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Noisette</h3>
+                        <span class="friend-breed">Hamster Doré</span>
+                        <p class="friend-description">Petite boule de poils hyperactive la nuit !</p>
+                        <div class="friend-tags">
+                            <span class="tag">Nocturne</span>
+                            <span class="tag">Mignon</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="cat">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=400" alt="Simba">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 9 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Simba</h3>
+                        <span class="friend-breed">Chat Roux</span>
+                        <p class="friend-description">Le roi de la maison ! Joueur et très vocal.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Joueur</span>
+                            <span class="tag">Bavard</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="dog">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?w=400" alt="Charlie">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 11 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Charlie</h3>
+                        <span class="friend-breed">Labrador</span>
+                        <p class="friend-description">Le meilleur ami de tous ! Toujours content et enthousiaste.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Joyeux</span>
+                            <span class="tag">Sociable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="cat">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=400" alt="Minette">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardée 6 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Minette</h3>
+                        <span class="friend-breed">Siamois</span>
+                        <p class="friend-description">Élégante et sophistiquée, elle choisit qui mérite son attention.</p>
+                        <div class="friend-tags">
+                            <span class="tag">Élégante</span>
+                            <span class="tag">Sélective</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="friend-card animate-on-scroll" data-category="other">
+                    <div class="friend-image">
+                        <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?w=400" alt="Pikachu">
+                        <div class="friend-overlay">
+                            <div class="friend-quick-info">
+                                <span><i class="fas fa-calendar"></i> Gardé 3 fois</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="friend-info">
+                        <h3>Pikachu</h3>
+                        <span class="friend-breed">Cochon d'Inde</span>
+                        <p class="friend-description">Petit bavard qui communique avec des cui-cui adorables !</p>
+                        <div class="friend-tags">
+                            <span class="tag">Bavard</span>
+                            <span class="tag">Sociable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Wall -->
+    <section class="memory-wall">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-on-scroll">Souvenirs</span>
+                <h2 class="section-title animate-on-scroll">Moments de bonheur</h2>
+                <p class="section-subtitle animate-on-scroll">Quelques instantanés de nos aventures ensemble</p>
+            </div>
+            <div class="memory-grid">
+                <div class="memory-item large animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600" alt="Promenade au parc">
+                    <div class="memory-overlay">
+                        <span>Promenade au parc 🌳</span>
+                    </div>
+                </div>
+                <div class="memory-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400" alt="Sieste câline">
+                    <div class="memory-overlay">
+                        <span>Sieste câline 💤</span>
+                    </div>
+                </div>
+                <div class="memory-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400" alt="Jeux entre amis">
+                    <div class="memory-overlay">
+                        <span>Jeux entre amis 🎾</span>
+                    </div>
+                </div>
+                <div class="memory-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=400" alt="Séance photo">
+                    <div class="memory-overlay">
+                        <span>Séance photo 📸</span>
+                    </div>
+                </div>
+                <div class="memory-item large animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600" alt="Aventure nature">
+                    <div class="memory-overlay">
+                        <span>Aventure nature 🏞️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Votre compagnon sera le prochain ?</h2>
+                <p>Rejoignez notre grande famille d'amis à quatre pattes !</p>
+                <a href="index.html#contact" class="btn btn-white">
+                    <i class="fas fa-paw"></i>
+                    Contactez-moi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Toutou Love</span>
+                    </a>
+                    <p>Garde d'animaux avec amour et passion depuis 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="tarifs.html">Tarifs</a></li>
+                        <li><a href="mes-amis.html">Mes Amis</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Garde à domicile</a></li>
+                        <li><a href="#">Promenades</a></li>
+                        <li><a href="#">Pension</a></li>
+                        <li><a href="#">Soins spéciaux</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Toutou Love. Tous droits réservés. Fait avec <i class="fas fa-heart"></i> pour les animaux.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

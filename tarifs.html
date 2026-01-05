@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs - Toutou Love</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-paw"></i>
+                <span>Toutou Love</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="tarifs.html" class="nav-link active">Tarifs</a></li>
+                <li><a href="mes-amis.html" class="nav-link">Mes Amis</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <h1 class="animate-fade-up">Nos Tarifs</h1>
+            <p class="animate-fade-up delay-1">Des formules adaptées à tous les besoins</p>
+        </div>
+        <div class="header-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing-intro animate-on-scroll">
+                <p>Tous nos tarifs sont transparents et sans surprise. Chaque formule inclut des photos quotidiennes et un compte-rendu détaillé de chaque visite.</p>
+            </div>
+
+            <!-- Pricing Toggle -->
+            <div class="pricing-toggle animate-on-scroll">
+                <span class="toggle-label active" data-type="dogs">🐕 Chiens</span>
+                <div class="toggle-switch" id="pricing-toggle">
+                    <div class="toggle-slider"></div>
+                </div>
+                <span class="toggle-label" data-type="cats">🐱 Chats & NAC</span>
+            </div>
+
+            <!-- Dog Pricing -->
+            <div class="pricing-grid" id="dogs-pricing">
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-walking"></i>
+                        </div>
+                        <h3>Promenade</h3>
+                        <p class="pricing-desc">Balade quotidienne</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">15</span>
+                            <span class="period">/ 30 min</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Promenade de 30 minutes</li>
+                            <li><i class="fas fa-check"></i> Jeux et exercices</li>
+                            <li><i class="fas fa-check"></i> Photo souvenir</li>
+                            <li><i class="fas fa-check"></i> Rapport de promenade</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-outline">Réserver</a>
+                    </div>
+                    <div class="pricing-badge">Populaire</div>
+                </div>
+
+                <div class="pricing-card featured animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3>Visite à domicile</h3>
+                        <p class="pricing-desc">Garde chez vous</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">25</span>
+                            <span class="period">/ visite</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Visite de 45-60 min</li>
+                            <li><i class="fas fa-check"></i> Repas et eau fraîche</li>
+                            <li><i class="fas fa-check"></i> Promenade incluse</li>
+                            <li><i class="fas fa-check"></i> Jeux et câlins</li>
+                            <li><i class="fas fa-check"></i> Photos quotidiennes</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-primary">Réserver</a>
+                    </div>
+                    <div class="pricing-badge best">Recommandé</div>
+                </div>
+
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3>Pension complète</h3>
+                        <p class="pricing-desc">Séjour chez moi</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">40</span>
+                            <span class="period">/ nuit</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Hébergement 24h</li>
+                            <li><i class="fas fa-check"></i> 3 promenades / jour</li>
+                            <li><i class="fas fa-check"></i> Repas inclus</li>
+                            <li><i class="fas fa-check"></i> Surveillance constante</li>
+                            <li><i class="fas fa-check"></i> Vidéos et photos</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-outline">Réserver</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cat Pricing -->
+            <div class="pricing-grid hidden" id="cats-pricing">
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Visite Express</h3>
+                        <p class="pricing-desc">Passage rapide</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">12</span>
+                            <span class="period">/ visite</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Visite de 20-30 min</li>
+                            <li><i class="fas fa-check"></i> Nourriture et eau</li>
+                            <li><i class="fas fa-check"></i> Litière propre</li>
+                            <li><i class="fas fa-check"></i> Câlins et jeux</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-outline">Réserver</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Visite Confort</h3>
+                        <p class="pricing-desc">Attention prolongée</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">18</span>
+                            <span class="period">/ visite</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Visite de 45 min</li>
+                            <li><i class="fas fa-check"></i> Soins complets</li>
+                            <li><i class="fas fa-check"></i> Brossage inclus</li>
+                            <li><i class="fas fa-check"></i> Séance de jeux</li>
+                            <li><i class="fas fa-check"></i> Photos quotidiennes</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-primary">Réserver</a>
+                    </div>
+                    <div class="pricing-badge best">Recommandé</div>
+                </div>
+
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <div class="pricing-icon">
+                            <i class="fas fa-house-user"></i>
+                        </div>
+                        <h3>Garde NAC</h3>
+                        <p class="pricing-desc">Lapins, hamsters...</p>
+                    </div>
+                    <div class="pricing-body">
+                        <div class="price">
+                            <span class="currency">€</span>
+                            <span class="amount">10</span>
+                            <span class="period">/ visite</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Visite adaptée</li>
+                            <li><i class="fas fa-check"></i> Nourriture fraîche</li>
+                            <li><i class="fas fa-check"></i> Nettoyage cage</li>
+                            <li><i class="fas fa-check"></i> Manipulations douces</li>
+                        </ul>
+                        <a href="index.html#contact" class="btn btn-outline">Réserver</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section class="additional-services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-on-scroll">Options</span>
+                <h2 class="section-title animate-on-scroll">Services supplémentaires</h2>
+            </div>
+            <div class="extras-grid">
+                <div class="extra-card animate-on-scroll">
+                    <div class="extra-icon">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <div class="extra-content">
+                        <h4>Administration de médicaments</h4>
+                        <p>Comprimés, gouttes, injections sous-cutanées</p>
+                    </div>
+                    <div class="extra-price">+5€</div>
+                </div>
+                <div class="extra-card animate-on-scroll">
+                    <div class="extra-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="extra-content">
+                        <h4>Promenade longue durée</h4>
+                        <p>Balade de 1 heure complète</p>
+                    </div>
+                    <div class="extra-price">25€</div>
+                </div>
+                <div class="extra-card animate-on-scroll">
+                    <div class="extra-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="extra-content">
+                        <h4>Transport vétérinaire</h4>
+                        <p>Accompagnement RDV véto</p>
+                    </div>
+                    <div class="extra-price">+15€</div>
+                </div>
+                <div class="extra-card animate-on-scroll">
+                    <div class="extra-icon">
+                        <i class="fas fa-calendar-week"></i>
+                    </div>
+                    <div class="extra-content">
+                        <h4>Forfait semaine</h4>
+                        <p>7 jours de visite quotidienne</p>
+                    </div>
+                    <div class="extra-price">-10%</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag animate-on-scroll">FAQ</span>
+                <h2 class="section-title animate-on-scroll">Questions fréquentes</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Comment se passe la première rencontre ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Je propose toujours une rencontre gratuite et sans engagement avant la première garde. Cela permet à votre animal de faire connaissance avec moi dans un environnement familier et de discuter de ses habitudes et besoins spécifiques.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Que faire en cas d'urgence ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Je dispose des coordonnées de votre vétérinaire et d'une clinique d'urgence. En cas de problème, je vous contacte immédiatement et prends les mesures nécessaires pour le bien-être de votre animal.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Acceptez-vous les animaux difficiles ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Chaque animal est unique ! Je prends le temps de comprendre le caractère de votre compagnon lors de la rencontre préalable. Ensemble, nous évaluons si je suis la bonne personne pour m'occuper de lui.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question">
+                        <span>Comment réserver ?</span>
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Contactez-moi par téléphone, email ou via le formulaire de contact. Je vous répondrai dans les 24h pour organiser une première rencontre et discuter de vos besoins.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2>Prêt à confier votre compagnon ?</h2>
+                <p>Contactez-moi dès maintenant pour organiser une rencontre gratuite</p>
+                <a href="index.html#contact" class="btn btn-white">
+                    <i class="fas fa-heart"></i>
+                    Nous contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-paw"></i>
+                        <span>Toutou Love</span>
+                    </a>
+                    <p>Garde d'animaux avec amour et passion depuis 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="tarifs.html">Tarifs</a></li>
+                        <li><a href="mes-amis.html">Mes Amis</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Garde à domicile</a></li>
+                        <li><a href="#">Promenades</a></li>
+                        <li><a href="#">Pension</a></li>
+                        <li><a href="#">Soins spéciaux</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Toutou Love. Tous droits réservés. Fait avec <i class="fas fa-heart"></i> pour les animaux.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
